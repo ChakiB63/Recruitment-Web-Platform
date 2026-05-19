@@ -1,0 +1,19 @@
+.container{
+    margin-top: 50px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.bg-2 {
+    background-color: rgba(0, 76, 255, 0.729);
+    color: aliceblue;
+}
+.bg-2 a{
+    color: aliceblue;
+}
+.bg-3{
+    background-color: rgb(80, 80, 103);
+}
+#logo{
+    float: left;
+}
